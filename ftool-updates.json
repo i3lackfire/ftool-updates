@@ -1,6 +1,6 @@
 {
-  "version": "2.0.208",
-  "downloadUrl": "https://github.com/i3lackfire/ftool-updates/releases/tag/v2.0.208",
+  "version": "2.0.209",
+  "downloadUrl": "https://raw.githubusercontent.com/i3lackfire/ftool-updates/main/patches/ftool-2.0.208-to-2.0.209.ftpatch",
   "patches": [
     {
       "from": "2.0.206.0",
@@ -9,6 +9,10 @@
     {
       "from": "2.0.207.0",
       "url": "https://github.com/i3lackfire/ftool-updates/releases/download/v2.0.208/ftool-2.0.207-to-2.0.208.ftpatch"
+    },
+    {
+      "from": "2.0.208.0",
+      "url": "https://raw.githubusercontent.com/i3lackfire/ftool-updates/main/patches/ftool-2.0.208-to-2.0.209.ftpatch"
     }
   ]
 }
