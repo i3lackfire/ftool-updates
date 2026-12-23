@@ -1,14 +1,4 @@
 {
-  "version": "2.0.207",
-  "downloadUrl": "https://github.com/i3lackfire/ftool-updates/releases/tag/v2.0.207",
-  "patches": [
-    {
-      "from": "2.0.206.0",
-      "url": "https://github.com/i3lackfire/ftool-updates/releases/download/v2.0.207/ftool-2.0.206-to-2.0.207.ftpatch"
-    }
-  ]
-}
-{
   "version": "2.0.208",
   "downloadUrl": "https://github.com/i3lackfire/ftool-updates/releases/tag/v2.0.208",
   "patches": [
