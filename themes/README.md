@@ -1,12 +1,10 @@
 # F-Tool by Ainz – Themes
 
-Zwei optionale Designs für F-Tool 2.0.212 mit dem vorhandenen Designimport:
+Zwei optionale Designs mit Hintergrundbildern für F-Tool 2.0.212:
 
-- **Albedo – Dark Desire**: Burgunderrot, Gold, animierte Glut.
-- **Albedo & Kurumi – Gothic Edition**: Dunkelrot, Violett, animiertes Neonlicht.
+- [Albedo – Dark Desire (.fttheme)](./Albedo-Dark-Desire.fttheme): Burgunderrot, Gold, animierte Glut.
+- [Albedo & Kurumi – Gothic Edition (.fttheme)](./Albedo-Kurumi-Gothic-Edition.fttheme): Dunkelrot, Violett, animiertes Neonlicht.
 
-Die JSON-Dateien enthalten die Designparameter, nicht die Hintergrundbilder. Die fertigen binären .fttheme-Pakete müssen separat hinzugefügt werden. Dieses Verzeichnis verändert weder die EXE noch den Updatekanal.
+Installation: Datei herunterladen, in F-Tool unter Einstellungen → Designs → Design importieren auswählen und mit OK bestätigen. Animation und Karten-Deckkraft sind einstellbar. Ein Windows-Laufzeittest steht noch aus.
 
-Installation: Einstellungen → Designs → Design importieren → gewünschte .fttheme-Datei auswählen → OK. Unter Layout kann die bisherige Fensteranordnung explizit gewählt werden. Animation und Karten-Deckkraft sind einstellbar. Ein Windows-Laufzeittest steht noch aus.
-
-Ein .fttheme-Paket ist ein ZIP mit theme.json (Version 1) und background (PNG/JPEG/BMP). Die hier enthaltenen JSON-Dateien können als theme.json verwendet werden.
+Die Pakete sind ZIP-Archive mit theme.json und Hintergrundbild. Die JSON-Dateien daneben enthalten nur die Designparameter. Die Themes sind optional; die EXE und der automatische Updatekanal bleiben unverändert.
