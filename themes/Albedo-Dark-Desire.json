@@ -1,0 +1,17 @@
+{
+  "Version": 1,
+  "Design": {
+    "Name": "Albedo – Dark Desire",
+    "Accent": "#F2C48C",
+    "Background": "#190B10",
+    "Image": "",
+    "ZafkielReferenceImage": "",
+    "CardOpacity": 0.72,
+    "Ember": true,
+    "Motion": true,
+    "Intensity": 0.28,
+    "Effect": "Glut",
+    "PaletteEffect": "Rubinpalais",
+    "BackdropEffect": ""
+  }
+}

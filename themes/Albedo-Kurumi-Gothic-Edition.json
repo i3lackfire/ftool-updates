@@ -1,0 +1,17 @@
+{
+  "Version": 1,
+  "Design": {
+    "Name": "Albedo & Kurumi – Gothic Edition",
+    "Accent": "#D8B8FA",
+    "Background": "#210810",
+    "Image": "",
+    "ZafkielReferenceImage": "",
+    "CardOpacity": 0.72,
+    "Ember": true,
+    "Motion": true,
+    "Intensity": 0.25,
+    "Effect": "Neon",
+    "PaletteEffect": "Rubinglut",
+    "BackdropEffect": ""
+  }
+}
